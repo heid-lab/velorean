@@ -1,0 +1,10 @@
+__pycache__/
+*.egg-info/
+.venv/
+.DS_Store
+
+# data and outputs
+/data/
+/runs/
+*.h5
+*.npz

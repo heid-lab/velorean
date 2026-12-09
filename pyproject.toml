@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "velorean"
+version = "0.1.0"
+description = "Generative molecular dynamics with flow matching under periodic boundary conditions"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.2",
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "scipy>=1.10",
+    "h5py>=3.8",
+    "ase>=3.22",
+]
+
+[project.optional-dependencies]
+# Frozen MACE encoder and the from-scratch MACE backbone.
+mace = ["mace-torch>=0.3.10"]
+wandb = ["wandb>=0.16"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,30 @@
+[project]
+name = "cu-h2o-analysis"
+version = "0.1.0"
+authors = [
+    { name = "Johannes Schörghuber", email = "johannes.schoerghuber@tuwien.ac.at" },
+]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "ase",
+    "h5py",
+    "joblib",
+    "matplotlib",
+    "numpy",
+    "scipy",
+    "tqdm",
+    "vesin",
+]
+
+[dependency-groups]
+dev = ["pre-commit", "pyrefly", "ruff", "scipy-stubs", "types-tqdm"]
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "B", "UP"]
+
+[tool.pyrefly]
+project-includes = [
+    "**/*.py*",
+    "**/*.ipynb",
+]
